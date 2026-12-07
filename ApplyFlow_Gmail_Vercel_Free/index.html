@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>ApplyFlow — Your career, organized</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-icon"><svg viewBox="0 0 32 32" width="27" height="27" fill="none"><path d="M5 17.5 13 25l14-18" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 9h8" stroke="white" opacity=".5" stroke-width="3" stroke-linecap="round"/></svg></span><span>apply<span class="brand-light">flow</span><small>CAREER COMMAND CENTER</small></span></div>
+      <p class="side-section">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button data-nav="dashboard" class="nav-link active"><span data-icon="layout-dashboard"></span> Overview</button>
+        <button data-nav="applications" class="nav-link"><span data-icon="briefcase-business"></span> Applications <span id="sidebar-count" class="nav-count">0</span></button>
+        <button data-nav="activity" class="nav-link"><span data-icon="activity"></span> Email activity</button>
+      </nav>
+      <p class="side-section side-section-settings">PREFERENCES</p>
+      <nav class="side-nav"><button data-nav="settings" class="nav-link"><span data-icon="settings"></span> Settings & Gmail</button></nav>
+      <div class="sidebar-bottom">
+        <div class="side-tip"><div class="tip-symbol"><span data-icon="sparkles"></span></div><strong>Spend less time tracking.</strong><p>More time preparing for what comes next.</p><button class="tip-action" data-action="open-add">+ Add an application</button></div>
+        <div class="sidebar-profile"><span class="profile-avatar">AF</span><span><strong>Browser workspace</strong><small>Stored only on this device</small></span><span data-icon="shield-check" class="side-shield"></span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><button id="mobile-menu" class="icon-only mobile-menu" aria-label="Toggle menu"><span data-icon="menu"></span></button><div class="breadcrumb"><span class="bread-root">Workspace</span><span class="bread-slash">/</span><span id="current-page">Overview</span></div><div class="topbar-right"><span class="privacy-pill"><span class="privacy-dot"></span> Private · browser-only</span><span id="gmail-chip" class="gmail-chip"><span class="status-dot"></span> Gmail not connected</span><button class="top-profile" aria-label="Open settings" data-nav="settings">AF</button></div></header>
+      <div class="demo-ribbon"><strong>Gmail-enabled prototype</strong><span>Connect Gmail under Settings to import actual recruiting emails. Gmail data is processed in this browser, not uploaded to this site. Fictional examples are labeled Demo.</span></div><main class="content" id="main-content" aria-live="polite"></main>
+      <footer class="footer">ApplyFlow <span>·</span> Made for students, built around their search <span>·</span> Browser-only · Gmail read-only · <a href="/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a></footer>
+    </div>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toast-root" role="status" aria-live="polite"></div>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="/static/config.js" defer></script>
+  <script src="/static/email_classifier.js" defer></script>
+  <script src="/static/local_store.js" defer></script>
+  <script src="/static/gmail_client.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

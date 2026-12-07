@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+credentials.json
+client_secret*.json
+token.json
+gmail_token.json
+instance/
+__pycache__/
+*.pyc
